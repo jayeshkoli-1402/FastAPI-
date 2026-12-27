@@ -52,5 +52,5 @@ def returnpost(id: int):
         if post["id"] == id:
             return post
     raise HTTPException(
-        status_code=status.HTTP_404_NOT_FOUND, detail="resource not found"
+        status_code=status.HTTP_404_NOT_FOUND, detail="resource not found !"
     )
