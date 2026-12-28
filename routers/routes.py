@@ -3,7 +3,7 @@ from fastapi.templating import Jinja2Templates
 
 from schemas.schemas import PostResponce
 
-router = APIRouter(tags=["router"], prefix="/router")
+router = APIRouter(tags=["router"])
 templates = Jinja2Templates(directory="templates")
 posts: list[dict] = [
     {
